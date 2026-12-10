@@ -1,3 +1,8 @@
 - get() → expects exactly one matching record.
 - all() → retrieves all records.
 - create() → creates and saves a record.
+
+
+The key difference:
+- get() expects exactly one result.
+- filter() can return zero, one, or many results.
