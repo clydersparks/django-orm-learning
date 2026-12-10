@@ -1,0 +1,3 @@
+- get() → expects exactly one matching record.
+- all() → retrieves all records.
+- create() → creates and saves a record.
